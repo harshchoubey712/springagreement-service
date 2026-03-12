@@ -1,0 +1,56 @@
+### ========================================
+### BASE URL
+### ========================================
+
+@baseUrl = http://localhost:8081/api/agreements
+
+
+### ========================================
+### 1️⃣ CREATE AGREEMENT
+### ========================================
+
+POST http://localhost:8081/api/agreements
+Content-Type: application/json
+Accept: application/json
+
+{
+  "agreementNumber": "AGR-1003",
+  "customerId": "CUST-2003",
+  "status": "ACTIVE"
+}
+
+
+### ========================================
+### 2️⃣ GET AGREEMENT BY ID
+### ========================================
+
+GET {{baseUrl}}/2
+Accept: application/json
+
+
+### ========================================
+### 3️⃣ GET ALL AGREEMENTS
+### ========================================
+
+GET {{baseUrl}}
+Accept: application/json
+
+
+### ========================================
+### 4️⃣ UPDATE AGREEMENT STATUS
+### ========================================
+
+PUT {{baseUrl}}/1/status
+Content-Type: application/json
+
+{
+  "status": "INACTIVE"
+}
+
+
+### ========================================
+### 5️⃣ DELETE AGREEMENT
+### ========================================
+
+DELETE {{baseUrl}}/1
+Accept: application/json
